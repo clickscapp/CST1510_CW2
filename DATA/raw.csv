@@ -1,0 +1,232 @@
+country,cases,cases_daily,deaths,recovered,active_per_mil,recovered_per_mil,flag,critical_per_mil
+Afghanistan,234174,0,7996,211080,370.46,5179.32,https://disease.sh/assets/img/flags/af.png,0.0
+Albania,334863,0,3605,330233,357.59,115209.32,https://disease.sh/assets/img/flags/al.png,0.0
+Algeria,272010,0,6881,183061,1809.65,4036.61,https://disease.sh/assets/img/flags/dz.png,0.0
+Andorra,48015,0,165,0,617714.26,0.0,https://disease.sh/assets/img/flags/ad.png,0.0
+Angola,107327,0,1937,103419,56.27,2952.52,https://disease.sh/assets/img/flags/ao.png,0.0
+Anguilla,3904,0,12,0,255548.26,0.0,https://disease.sh/assets/img/flags/ai.png,0.0
+Antigua and Barbuda,9106,0,146,8954,60.3,89981.81,https://disease.sh/assets/img/flags/ag.png,0.0
+Argentina,10128845,0,130841,9997258,16.21,217283.35,https://disease.sh/assets/img/flags/ar.png,0.0
+Armenia,451831,0,8777,435162,2655.48,146422.27,https://disease.sh/assets/img/flags/am.png,0.0
+Aruba,44224,0,292,42438,13883.6,394372.22,https://disease.sh/assets/img/flags/aw.png,18.59
+Australia,11853144,0,24414,11820014,334.35,453416.25,https://disease.sh/assets/img/flags/au.png,0.12
+Austria,6081287,0,22542,6054934,420.33,667820.41,https://disease.sh/assets/img/flags/at.png,0.0
+Azerbaijan,835234,0,10400,824089,72.33,80007.05,https://disease.sh/assets/img/flags/az.png,0.0
+Bahamas,38084,0,844,36366,2182.18,90797.87,https://disease.sh/assets/img/flags/bs.png,2.5
+Bahrain,729549,0,1574,727915,33.63,408027.99,https://disease.sh/assets/img/flags/bh.png,0.0
+Bangladesh,2049377,0,29493,0,12031.31,0.0,https://disease.sh/assets/img/flags/bd.png,0.0
+Barbados,110578,0,648,108647,4454.51,377216.4,https://disease.sh/assets/img/flags/bb.png,0.0
+Belarus,994037,0,7118,985592,140.68,104485.62,https://disease.sh/assets/img/flags/by.png,0.0
+Belgium,4861695,0,34376,4826798,44.65,413668.41,https://disease.sh/assets/img/flags/be.png,0.0
+Belize,71409,0,688,0,171573.79,0.0,https://disease.sh/assets/img/flags/bz.png,0.0
+Benin,28036,0,163,27847,2.03,2178.15,https://disease.sh/assets/img/flags/bj.png,0.0
+Bermuda,18860,0,165,18685,161.45,301667.77,https://disease.sh/assets/img/flags/bm.png,0.0
+Bhutan,62697,0,21,61564,1411.27,78132.75,https://disease.sh/assets/img/flags/bt.png,0.0
+Bolivia,1212131,0,22407,1177145,1048.89,98155.49,https://disease.sh/assets/img/flags/bo.png,18.34
+Bosnia,403615,0,16388,379084,2506.07,116665.75,https://disease.sh/assets/img/flags/ba.png,0.0
+Botswana,330638,0,2801,327049,322.8,133972.67,https://disease.sh/assets/img/flags/bw.png,0.41
+Brazil,38743918,0,711380,36249161,8281.16,168323.92,https://disease.sh/assets/img/flags/br.png,0.0
+British Virgin Islands,7392,0,64,0,239508.43,0.0,https://disease.sh/assets/img/flags/vg.png,0.0
+Brunei,343719,0,225,243601,224261.45,546888.29,https://disease.sh/assets/img/flags/bn.png,6.74
+Bulgaria,1339851,0,38748,1292944,1192.04,188899.95,https://disease.sh/assets/img/flags/bg.png,3.21
+Burkina Faso,22114,0,400,21596,5.34,977.07,https://disease.sh/assets/img/flags/bf.png,0.0
+Burundi,54721,0,38,53569,88.24,4243.14,https://disease.sh/assets/img/flags/bi.png,0.0
+Cabo Verde,64477,0,417,63755,537.28,112308.39,https://disease.sh/assets/img/flags/cv.png,40.52
+Cambodia,139103,0,3056,136044,0.17,7923.98,https://disease.sh/assets/img/flags/kh.png,0.0
+Cameroon,125379,0,1974,123280,4.48,4416.81,https://disease.sh/assets/img/flags/cm.png,0.0
+Canada,4946090,0,59034,4881312,149.63,127155.85,https://disease.sh/assets/img/flags/ca.png,2.58
+Caribbean Netherlands,11682,0,38,10476,43832.33,393139.94,https://disease.sh/assets/img/flags/bq.png,0.0
+Cayman Islands,31472,0,37,8553,340116.24,127131.11,https://disease.sh/assets/img/flags/ky.png,14.86
+Central African Republic,15440,0,113,15200,25.32,3029.89,https://disease.sh/assets/img/flags/cf.png,0.4
+Chad,7701,0,194,4874,151.2,279.9,https://disease.sh/assets/img/flags/td.png,0.0
+Channel Islands,101717,0,228,101321,952.04,574177.02,https://disease.sh/assets/img/flags/je.png,0.0
+Chile,5384853,0,64497,5252450,3527.55,272851.78,https://disease.sh/assets/img/flags/cl.png,0.36
+China,503302,0,5272,379053,82.14,261.69,https://disease.sh/assets/img/flags/cn.png,0.0
+Colombia,6400173,0,143200,6212152,870.1,120594.43,https://disease.sh/assets/img/flags/co.png,6.64
+Comoros,9109,0,161,8939,9.92,9851.02,https://disease.sh/assets/img/flags/km.png,0.0
+Congo,25375,0,386,24006,169.55,4140.53,https://disease.sh/assets/img/flags/cg.png,0.0
+Cook Islands,7203,0,2,7150,2902.51,406920.49,https://disease.sh/assets/img/flags/ck.png,0.0
+Costa Rica,1238883,0,9428,0,237238.71,0.0,https://disease.sh/assets/img/flags/cr.png,0.0
+Croatia,1309728,0,18687,1258432,8033.19,310013.14,https://disease.sh/assets/img/flags/hr.png,0.0
+Cuba,1115251,0,8530,1106660,5.4,97885.55,https://disease.sh/assets/img/flags/cu.png,0.0
+Curaçao,45986,0,295,44720,5866.04,270164.14,https://disease.sh/assets/img/flags/cw.png,18.12
+Cyprus,681110,0,1365,679745,0.0,555625.49,https://disease.sh/assets/img/flags/cy.png,0.0
+Czechia,4759041,0,43517,4715206,29.62,439163.72,https://disease.sh/assets/img/flags/cz.png,0.19
+Côte d'Ivoire,88384,0,835,87497,1.87,3153.92,https://disease.sh/assets/img/flags/ci.png,0.0
+DRC,99338,0,1468,84489,140.5,887.11,https://disease.sh/assets/img/flags/cd.png,0.0
+Denmark,3183756,0,8814,3174942,0.0,544124.97,https://disease.sh/assets/img/flags/dk.png,0.0
+Diamond Princess,712,0,13,699,0.0,0.0,https://disease.sh/assets/img/flags/unknown.png,0.0
+Djibouti,15690,0,189,15427,72.83,15182.61,https://disease.sh/assets/img/flags/dj.png,0.0
+Dominica,16038,0,74,15964,0.0,220667.92,https://disease.sh/assets/img/flags/dm.png,0.0
+Dominican Republic,675890,0,4384,671316,17.18,60717.58,https://disease.sh/assets/img/flags/do.png,0.36
+Ecuador,1070188,0,36043,1034145,0.0,57092.94,https://disease.sh/assets/img/flags/ec.png,0.0
+Egypt,516023,0,24613,442182,463.73,4165.37,https://disease.sh/assets/img/flags/eg.png,1.15
+El Salvador,201855,0,4230,179410,2780.75,27389.21,https://disease.sh/assets/img/flags/sv.png,0.0
+Equatorial Guinea,17229,0,183,16907,92.87,11296.47,https://disease.sh/assets/img/flags/gq.png,3.34
+Eritrea,10189,0,103,10086,0.0,2754.05,https://disease.sh/assets/img/flags/er.png,0.0
+Estonia,628070,0,3001,0,472852.92,0.0,https://disease.sh/assets/img/flags/ee.png,0.0
+Ethiopia,501157,0,7574,488171,44.8,4040.73,https://disease.sh/assets/img/flags/et.png,0.0
+Falkland Islands (Malvinas),1930,0,0,1930,0.0,545351.79,https://disease.sh/assets/img/flags/fk.png,0.0
+Faroe Islands,34658,0,28,0,703390.0,0.0,https://disease.sh/assets/img/flags/fo.png,0.0
+Fiji,69117,0,885,67226,1106.14,73918.1,https://disease.sh/assets/img/flags/fj.png,0.0
+Finland,1516117,0,11958,1503989,30.6,270747.04,https://disease.sh/assets/img/flags/fi.png,0.0
+France,40138560,0,167642,39970918,0.0,609456.61,https://disease.sh/assets/img/flags/fr.png,0.0
+French Guiana,98041,0,420,11254,274906.18,35821.48,https://disease.sh/assets/img/flags/gf.png,19.1
+French Polynesia,79254,0,650,0,276614.91,0.0,https://disease.sh/assets/img/flags/pf.png,0.0
+Gabon,49051,0,307,48674,30.02,20876.39,https://disease.sh/assets/img/flags/ga.png,0.0
+Gambia,12626,0,372,12189,25.41,4764.15,https://disease.sh/assets/img/flags/gm.png,0.0
+Georgia,1861665,0,17132,0,464765.63,0.0,https://disease.sh/assets/img/flags/ge.png,0.0
+Germany,38828995,0,183027,38240600,4832.51,455876.98,https://disease.sh/assets/img/flags/de.png,0.0
+Ghana,171889,0,1462,170425,0.06,5260.77,https://disease.sh/assets/img/flags/gh.png,0.0
+Gibraltar,20550,0,113,0,606367.2,0.0,https://disease.sh/assets/img/flags/gi.png,0.0
+Greece,6101379,0,37869,0,587740.95,0.0,https://disease.sh/assets/img/flags/gr.png,0.0
+Greenland,11971,0,21,2761,161286.93,48461.55,https://disease.sh/assets/img/flags/gl.png,70.21
+Grenada,19693,0,238,19358,854.81,170592.64,https://disease.sh/assets/img/flags/gd.png,35.25
+Guadeloupe,203235,0,1021,0,505795.48,0.0,https://disease.sh/assets/img/flags/gp.png,0.0
+Guatemala,1291293,0,20289,1269891,59.89,68332.35,https://disease.sh/assets/img/flags/gt.png,0.27
+Guinea,38572,0,468,37757,25.03,2723.05,https://disease.sh/assets/img/flags/gn.png,0.0
+Guinea-Bissau,9614,0,177,8929,246.2,4327.39,https://disease.sh/assets/img/flags/gw.png,2.91
+Guyana,74137,0,1300,72013,1037.72,90691.33,https://disease.sh/assets/img/flags/gy.png,0.0
+Haiti,34667,0,860,33734,6.25,2888.11,https://disease.sh/assets/img/flags/ht.png,0.0
+Holy See (Vatican City State),29,0,0,29,0.0,36295.37,https://disease.sh/assets/img/flags/va.png,0.0
+Honduras,474590,0,11165,0,45339.38,0.0,https://disease.sh/assets/img/flags/hn.png,0.0
+Hong Kong,2937609,0,14924,2916005,878.45,383467.96,https://disease.sh/assets/img/flags/hk.png,0.0
+Hungary,2230232,0,49048,2152155,3021.88,224036.75,https://disease.sh/assets/img/flags/hu.png,0.0
+Iceland,209906,0,229,0,607067.89,0.0,https://disease.sh/assets/img/flags/is.png,0.0
+India,45035393,0,533570,0,31637.15,0.0,https://disease.sh/assets/img/flags/in.png,0.0
+Indonesia,6829221,0,162063,6647104,71.84,23813.27,https://disease.sh/assets/img/flags/id.png,0.0
+Iran,7627186,0,146811,0,86958.01,0.0,https://disease.sh/assets/img/flags/ir.png,0.0
+Iraq,2465545,0,25375,2439497,15.96,57856.02,https://disease.sh/assets/img/flags/iq.png,0.0
+Ireland,1734582,0,9491,1724921,33.86,343596.14,https://disease.sh/assets/img/flags/ie.png,3.78
+Isle of Man,38008,0,116,0,441981.99,0.0,https://disease.sh/assets/img/flags/im.png,0.0
+Israel,4841772,0,12707,4798473,3280.29,514526.38,https://disease.sh/assets/img/flags/il.png,0.0
+Italy,26723249,0,196487,26361218,2747.04,437437.87,https://disease.sh/assets/img/flags/it.png,0.37
+Jamaica,156869,0,3756,0,51292.52,0.0,https://disease.sh/assets/img/flags/jm.png,0.0
+Japan,33803572,0,74694,0,268574.44,0.0,https://disease.sh/assets/img/flags/jp.png,0.0
+Jordan,1746997,0,14122,1731007,181.34,168044.75,https://disease.sh/assets/img/flags/jo.png,5.73
+Kazakhstan,1411831,0,13848,1383020,779.12,72013.38,https://disease.sh/assets/img/flags/kz.png,1.25
+Kenya,344130,0,5689,337309,20.14,6000.31,https://disease.sh/assets/img/flags/ke.png,0.0
+Kiribati,5085,0,24,2703,19105.65,21901.0,https://disease.sh/assets/img/flags/ki.png,24.31
+Kuwait,667158,0,2570,0,151721.13,0.0,https://disease.sh/assets/img/flags/kw.png,0.0
+Kyrgyzstan,206897,0,2991,196406,1114.7,29191.15,https://disease.sh/assets/img/flags/kg.png,19.47
+Lao People's Democratic Republic,218970,0,758,0,29168.74,0.0,https://disease.sh/assets/img/flags/la.png,0.0
+Latvia,982505,0,6715,971406,2371.22,525414.63,https://disease.sh/assets/img/flags/lv.png,0.0
+Lebanon,1243838,0,10952,1087587,21735.57,162694.33,https://disease.sh/assets/img/flags/lb.png,11.07
+Lesotho,36138,0,723,25980,4336.54,11940.99,https://disease.sh/assets/img/flags/ls.png,0.0
+Liberia,8090,0,295,7783,2.26,1467.07,https://disease.sh/assets/img/flags/lr.png,0.38
+Libyan Arab Jamahiriya,507274,0,6437,500835,0.28,71133.81,https://disease.sh/assets/img/flags/ly.png,0.0
+Liechtenstein,21574,0,94,0,559564.44,0.0,https://disease.sh/assets/img/flags/li.png,0.0
+Lithuania,1397806,0,9897,1387478,161.93,521273.56,https://disease.sh/assets/img/flags/lt.png,0.0
+Luxembourg,391232,0,1232,0,607125.79,0.0,https://disease.sh/assets/img/flags/lu.png,0.0
+MS Zaandam,9,0,2,7,0.0,0.0,https://disease.sh/assets/img/flags/unknown.png,0.0
+Macao,27673,0,123,3487,36049.98,5224.05,https://disease.sh/assets/img/flags/mo.png,0.0
+Macedonia,350567,0,9976,337068,1692.69,161950.39,https://disease.sh/assets/img/flags/mk.png,0.0
+Madagascar,68486,0,1426,66862,6.79,2291.51,https://disease.sh/assets/img/flags/mg.png,0.0
+Malawi,89535,0,2686,0,4303.54,0.0,https://disease.sh/assets/img/flags/mw.png,0.0
+Malaysia,5278406,0,37348,5233268,234.77,157718.47,https://disease.sh/assets/img/flags/my.png,0.33
+Maldives,186694,0,316,163687,41943.86,302572.16,https://disease.sh/assets/img/flags/mv.png,46.21
+Mali,33164,0,743,32332,4.14,1505.65,https://disease.sh/assets/img/flags/ml.png,0.0
+Malta,121420,0,885,120149,869.3,270585.74,https://disease.sh/assets/img/flags/mt.png,0.0
+Marshall Islands,16138,0,17,16121,0.0,268428.33,https://disease.sh/assets/img/flags/mh.png,0.0
+Martinique,230354,0,1102,0,612830.71,0.0,https://disease.sh/assets/img/flags/mq.png,0.0
+Mauritania,63848,0,997,62471,77.52,12744.03,https://disease.sh/assets/img/flags/mr.png,0.0
+Mauritius,43025,0,1051,41278,546.0,32381.84,https://disease.sh/assets/img/flags/mu.png,0.0
+Mayotte,42027,0,188,0,146157.85,0.0,https://disease.sh/assets/img/flags/yt.png,0.0
+Mexico,7702809,0,334958,6899865,3557.13,52445.42,https://disease.sh/assets/img/flags/mx.png,0.0
+Micronesia,26547,0,65,0,225399.82,0.0,https://disease.sh/assets/img/flags/fm.png,0.0
+Moldova,635145,0,12218,0,155220.65,0.0,https://disease.sh/assets/img/flags/md.png,0.0
+Monaco,17181,0,67,0,430183.75,0.0,https://disease.sh/assets/img/flags/mc.png,0.0
+Mongolia,1011496,0,2284,1009212,0.0,298753.31,https://disease.sh/assets/img/flags/mn.png,0.0
+Montenegro,296542,0,2846,291794,3028.9,464677.12,https://disease.sh/assets/img/flags/me.png,0.0
+Montserrat,1403,0,8,1376,3826.79,277139.98,https://disease.sh/assets/img/flags/ms.png,0.0
+Morocco,1278992,0,16303,0,33428.56,0.0,https://disease.sh/assets/img/flags/ma.png,0.0
+Mozambique,233731,0,2250,228805,80.87,6914.74,https://disease.sh/assets/img/flags/mz.png,0.33
+Myanmar,641873,0,19495,620159,40.18,11229.24,https://disease.sh/assets/img/flags/mm.png,0.0
+N. Korea,4772813,0,74,4772739,0.0,183632.72,https://disease.sh/assets/img/flags/kp.png,0.0
+Namibia,172389,0,4106,167099,449.53,63442.29,https://disease.sh/assets/img/flags/na.png,0.0
+Nauru,5393,0,1,5347,4127.3,490415.48,https://disease.sh/assets/img/flags/nr.png,0.0
+Nepal,1003450,0,12031,991322,3.21,32797.45,https://disease.sh/assets/img/flags/np.png,0.0
+Netherlands,8635786,0,22992,8612599,11.33,500399.47,https://disease.sh/assets/img/flags/nl.png,0.0
+New Caledonia,80064,0,314,0,274135.06,0.0,https://disease.sh/assets/img/flags/nc.png,0.0
+New Zealand,2621111,0,5697,2613791,331.35,533622.43,https://disease.sh/assets/img/flags/nz.png,0.0
+Nicaragua,18491,0,225,4225,2071.22,623.24,https://disease.sh/assets/img/flags/ni.png,0.0
+Niger,9931,0,312,8890,27.95,340.83,https://disease.sh/assets/img/flags/ne.png,0.04
+Nigeria,267188,0,3155,259953,18.82,1199.34,https://disease.sh/assets/img/flags/ng.png,0.05
+Niue,1059,0,0,1056,1849.57,651048.09,https://disease.sh/assets/img/flags/nu.png,0.0
+Norway,1509732,0,6638,1503094,0.0,272726.02,https://disease.sh/assets/img/flags/no.png,0.0
+Oman,399449,0,4628,0,74158.81,0.0,https://disease.sh/assets/img/flags/om.png,0.0
+Pakistan,1581936,0,30664,1538689,54.83,6704.85,https://disease.sh/assets/img/flags/pk.png,0.0
+Palau,6290,0,10,6276,219.38,344211.05,https://disease.sh/assets/img/flags/pw.png,0.0
+Palestine,621008,0,5404,615445,29.74,115132.41,https://disease.sh/assets/img/flags/ps.png,0.0
+Panama,1059893,0,8727,1051102,14.39,236363.96,https://disease.sh/assets/img/flags/pa.png,3.6
+Papua New Guinea,46864,0,670,46168,2.8,4968.48,https://disease.sh/assets/img/flags/pg.png,0.0
+Paraguay,837602,0,20155,0,111889.48,0.0,https://disease.sh/assets/img/flags/py.png,0.0
+Peru,4572667,0,222161,4350506,0.0,129155.66,https://disease.sh/assets/img/flags/pe.png,0.12
+Philippines,4140383,0,66864,4067381,54.56,36151.61,https://disease.sh/assets/img/flags/ph.png,0.0
+Poland,6661991,0,120598,0,173328.84,0.0,https://disease.sh/assets/img/flags/pl.png,0.0
+Portugal,5643062,0,28126,5614809,12.52,553697.57,https://disease.sh/assets/img/flags/pt.png,6.02
+Qatar,514524,0,690,513687,49.33,172383.1,https://disease.sh/assets/img/flags/qa.png,5.37
+Romania,3529735,0,68929,3460149,34.52,181813.26,https://disease.sh/assets/img/flags/ro.png,1.1
+Russia,24124215,0,402756,23545818,1204.62,161487.36,https://disease.sh/assets/img/flags/ru.png,0.0
+Rwanda,133518,0,1468,132039,0.81,9708.42,https://disease.sh/assets/img/flags/rw.png,0.0
+Réunion,494595,0,921,0,543657.31,0.0,https://disease.sh/assets/img/flags/re.png,0.0
+S. Korea,34571873,0,35934,34535939,0.0,672823.05,https://disease.sh/assets/img/flags/kr.png,0.0
+Saint Helena,2166,0,0,2,353883.89,327.06,https://disease.sh/assets/img/flags/sh.png,0.0
+Saint Kitts and Nevis,6607,0,48,6559,0.0,121753.82,https://disease.sh/assets/img/flags/kn.png,0.0
+Saint Lucia,30215,0,410,29805,0.0,161009.76,https://disease.sh/assets/img/flags/lc.png,0.0
+Saint Martin,12324,0,63,0,308608.1,0.0,https://disease.sh/assets/img/flags/mf.png,0.0
+Saint Pierre Miquelon,3452,0,2,2449,173814.9,425247.44,https://disease.sh/assets/img/flags/pm.png,0.0
+Saint Vincent and the Grenadines,9674,0,124,9493,510.98,85100.09,https://disease.sh/assets/img/flags/vc.png,0.0
+Samoa,17006,0,31,1605,75999.19,7936.15,https://disease.sh/assets/img/flags/ws.png,0.0
+San Marino,26185,0,128,26011,1349.57,763121.61,https://disease.sh/assets/img/flags/sm.png,0.0
+Sao Tome and Principe,6778,0,80,6685,57.1,29361.51,https://disease.sh/assets/img/flags/st.png,0.0
+Saudi Arabia,841469,0,9646,0,23206.17,0.0,https://disease.sh/assets/img/flags/sa.png,0.0
+Senegal,89053,0,1971,87024,3.29,4929.51,https://disease.sh/assets/img/flags/sn.png,0.0
+Serbia,2615054,0,18057,2596608,44.96,300081.27,https://disease.sh/assets/img/flags/rs.png,0.0
+Seychelles,51220,0,172,51048,0.0,513427.07,https://disease.sh/assets/img/flags/sc.png,0.0
+Sierra Leone,7779,0,126,0,921.33,0.0,https://disease.sh/assets/img/flags/sl.png,0.0
+Singapore,3006155,0,2024,3004131,0.0,505444.22,https://disease.sh/assets/img/flags/sg.png,0.67
+Sint Maarten,11051,0,92,10905,1228.22,248032.57,https://disease.sh/assets/img/flags/sx.png,0.0
+Slovakia,1877605,0,21224,1856381,0.0,339984.5,https://disease.sh/assets/img/flags/sk.png,4.21
+Slovenia,1356546,0,7100,1349424,10.59,649375.32,https://disease.sh/assets/img/flags/si.png,0.0
+Solomon Islands,25954,0,199,0,35713.34,0.0,https://disease.sh/assets/img/flags/sb.png,0.0
+Somalia,27334,0,1361,13182,759.48,782.7,https://disease.sh/assets/img/flags/so.png,0.0
+South Africa,4076463,0,102595,3912506,1009.97,64396.89,https://disease.sh/assets/img/flags/za.png,3.16
+South Sudan,18819,0,147,18115,47.94,1559.15,https://disease.sh/assets/img/flags/ss.png,0.09
+Spain,13914811,0,121760,13762417,655.71,294577.69,https://disease.sh/assets/img/flags/es.png,4.94
+Sri Lanka,672754,0,16897,655852,0.23,30397.52,https://disease.sh/assets/img/flags/lk.png,0.0
+St. Barth,5507,0,6,0,553142.28,0.0,https://disease.sh/assets/img/flags/bl.png,0.0
+Sudan,63993,0,5046,58947,0.0,1281.68,https://disease.sh/assets/img/flags/sd.png,0.0
+Suriname,82588,0,1408,0,136018.4,0.0,https://disease.sh/assets/img/flags/sr.png,0.0
+Swaziland,75191,0,1427,73116,546.92,61710.8,https://disease.sh/assets/img/flags/sz.png,0.0
+Sweden,2754129,0,27407,2726492,22.51,266806.9,https://disease.sh/assets/img/flags/se.png,0.0
+Switzerland,4453053,0,14452,4438309,33.28,505868.77,https://disease.sh/assets/img/flags/ch.png,0.0
+Syrian Arab Republic,57743,0,3165,54578,0.0,2818.41,https://disease.sh/assets/img/flags/sy.png,0.0
+Taiwan,10241523,0,19005,10222518,0.0,427924.62,https://disease.sh/assets/img/flags/tw.png,0.0
+Tajikistan,17786,0,125,17264,39.87,1733.77,https://disease.sh/assets/img/flags/tj.png,0.0
+Tanzania,43223,0,846,0,669.48,0.0,https://disease.sh/assets/img/flags/tz.png,0.0
+Thailand,4770149,0,34586,4692636,612.56,66962.85,https://disease.sh/assets/img/flags/th.png,0.0
+Timor-Leste,23460,0,138,23102,160.65,16869.8,https://disease.sh/assets/img/flags/tl.png,0.0
+Togo,39572,0,290,39281,0.12,4525.02,https://disease.sh/assets/img/flags/tg.png,0.0
+Tokelau,80,0,0,0,58055.15,0.0,https://disease.sh/assets/img/flags/tk.png,0.0
+Tonga,16950,0,13,15638,12055.8,145133.6,https://disease.sh/assets/img/flags/to.png,0.0
+Trinidad and Tobago,191496,0,4390,187078,19.91,133001.56,https://disease.sh/assets/img/flags/tt.png,0.0
+Tunisia,1153361,0,29423,0,93298.75,0.0,https://disease.sh/assets/img/flags/tn.png,0.0
+Turkey,17232066,0,102174,0,200204.49,0.0,https://disease.sh/assets/img/flags/tr.png,0.0
+Turks and Caicos Islands,6752,0,40,6709,75.49,168818.1,https://disease.sh/assets/img/flags/tc.png,100.65
+Tuvalu,2943,0,1,0,243825.63,0.0,https://disease.sh/assets/img/flags/tv.png,0.0
+UAE,1067030,0,2349,0,105604.41,0.0,https://disease.sh/assets/img/flags/ae.png,0.0
+UK,24910387,0,232112,24678275,0.0,360277.8,https://disease.sh/assets/img/flags/gb.png,0.0
+USA,111820082,0,1219487,109814428,2348.13,327994.92,https://disease.sh/assets/img/flags/us.png,2.81
+Uganda,172149,0,3632,100431,1405.78,2073.61,https://disease.sh/assets/img/flags/ug.png,0.0
+Ukraine,5557995,0,112418,5445577,0.0,126078.01,https://disease.sh/assets/img/flags/ua.png,0.0
+Uruguay,1041111,0,7664,1030944,715.96,294891.1,https://disease.sh/assets/img/flags/uy.png,5.15
+Uzbekistan,253662,0,1637,241486,306.53,7023.6,https://disease.sh/assets/img/flags/uz.png,0.67
+Vanuatu,12019,0,14,11976,90.11,37211.96,https://disease.sh/assets/img/flags/vu.png,0.0
+Venezuela,552695,0,5856,546537,10.32,18674.18,https://disease.sh/assets/img/flags/ve.png,1.06
+Vietnam,11625195,0,43206,10640971,9509.7,107535.02,https://disease.sh/assets/img/flags/vn.png,0.0
+Wallis and Futuna,3550,0,8,438,282644.33,39883.45,https://disease.sh/assets/img/flags/wf.png,0.0
+Western Sahara,10,0,1,9,0.0,14.37,https://disease.sh/assets/img/flags/eh.png,0.0
+Yemen,11945,0,2159,9124,21.25,292.86,https://disease.sh/assets/img/flags/ye.png,0.0
+Zambia,349304,0,4069,341316,201.28,17530.14,https://disease.sh/assets/img/flags/zm.png,0.0
+Zimbabwe,266359,0,5740,258888,112.91,16886.1,https://disease.sh/assets/img/flags/zw.png,0.78
